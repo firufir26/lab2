@@ -1,4 +1,4 @@
-﻿-- 1. Вывести трек-номера для всех отправлений, где сумма марок не совпадает с итоговой стоимостью отправки.
+-- 1. Вывести трек-номера для всех отправлений, где сумма марок не совпадает с итоговой стоимостью отправки.
 SELECT c.track_number, c.stamps_amount, mr.total_cost
 FROM correspondence c
 JOIN mail_reception mr ON c.track_number = mr.track_number
